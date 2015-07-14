@@ -10,7 +10,8 @@ On this page I will write down notes on the _user experience_ on creating a [web
     </span>
     Launch 
   </a>
-</button>```
+</button>
+```
 
 * I added a `button--gray` class to create a _disabled_ button
 
